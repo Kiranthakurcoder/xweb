@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from "react";
 import { Routes, Route, useNavigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
@@ -14,21 +13,20 @@ function App() {
   const navigate = useNavigate();
 
   const loadProfile = async () => {
-    const res = await fetch(`${BASE_URL}/admin/profile`, {
-      credentials: "include",
-    });
-    const data = await res.json();
-    if (data.success) {
-      setProfile(data.user);
-    } else {
-      setProfile(null);
+    try {
+      const res = await fetch(`${BASE_URL}/admin/profile`, {
+        credentials: "include",
+      });
+      const data = await res.json();
+      if (data.success) setProfile(data.user);
+      else setProfile(null);
+    } catch (error) {
+      console.error(error);
     }
   };
 
   const handleLogout = async () => {
-    await fetch(`${BASE_URL}/auth/logout`, {
-      credentials: "include",
-    });
+    await fetch(`${BASE_URL}/auth/logout`, { credentials: "include" });
     setProfile(null);
     navigate("/");
   };
@@ -38,9 +36,11 @@ function App() {
   }, []);
 
   return (
-    <>
+    <div className="bg-white dark:bg-black min-h-screen text-gray-900 dark:text-gray-100 transition-colors duration-300">
       <Navbar profile={profile} logout={handleLogout} />
-      <div className="max-w-xl mx-auto p-4">
+
+      {/* Ye div full width lega, mobile pe kat-ke nahi baithega */}
+      <div className="w-full">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route
@@ -67,7 +67,7 @@ function App() {
           />
         </Routes>
       </div>
-    </>
+    </div>
   );
 }
 

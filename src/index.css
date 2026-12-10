@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+@import "tailwindcss";
+
+/* Tailwind v4 mein dark mode enable karne ke liye ye line likhni padti hai */
+@variant dark (&:where(.dark, .dark *));
