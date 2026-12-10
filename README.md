@@ -1,8 +1,25 @@
-# React + Vite
+# X-Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application built with **React.js** and **Vite**. This project focuses on delivering a fast, seamless, and engaging user experience.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [Yahan apna live link daalo, agar deploy kiya hai toh]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- ⚡ Fast and optimized performance (powered by Vite)
+- 📱 Fully responsive design for mobile, tablet, and desktop
+- 🎨 Clean and modern UI
+- 🧩 Component-based architecture for scalability
+- 🔄 Smooth transitions and dynamic routing
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Styling:** CSS3 / Tailwind CSS (jo bhi aapne use kiya ho)
+- **JavaScript (ES6+)**
+
+## 💻 Run Locally
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Kiranthakurcoder/xweb.git
+   cd xweb
